@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|c:\\users\\shere\\source\\repos\\45\\hospitalmanagementsystem\\hospitalmanagementsystem\\hospitaldemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|solutionrelative:hospitalmanagementsystem\\hospitaldemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|c:\\users\\shere\\source\\repos\\45\\hospitalmanagementsystem\\hospitalmanagementsystem\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|solutionrelative:hospitalmanagementsystem\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B325BBA-6F87-0698-DE94-11CD981FC9ED}|HospitalManagementTests\\HospitalManagementTests.csproj|c:\\users\\shere\\source\\repos\\45\\hospitalmanagementsystem\\hospitalmanagementtests\\hospitaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B325BBA-6F87-0698-DE94-11CD981FC9ED}|HospitalManagementTests\\HospitalManagementTests.csproj|solutionrelative:hospitalmanagementtests\\hospitaltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|c:\\users\\shere\\source\\repos\\45\\hospitalmanagementsystem\\hospitalmanagementsystem\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|solutionrelative:hospitalmanagementsystem\\medicalrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|c:\\users\\shere\\source\\repos\\45\\hospitalmanagementsystem\\hospitalmanagementsystem\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|solutionrelative:hospitalmanagementsystem\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|c:\\users\\shere\\source\\repos\\45\\hospitalmanagementsystem\\hospitalmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|solutionrelative:hospitalmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|c:\\users\\shere\\source\\repos\\45\\hospitalmanagementsystem\\hospitalmanagementsystem\\hospitalroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2741FBE-12FF-4F81-9250-315593F07FD7}|HospitalManagementSystem\\HospitalManagementSystem.csproj|solutionrelative:hospitalmanagementsystem\\hospitalroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HospitalDemo.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\HospitalDemo.cs",
+              "RelativeDocumentMoniker": "HospitalManagementSystem\\HospitalDemo.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\HospitalDemo.cs*",
+              "RelativeToolTip": "HospitalManagementSystem\\HospitalDemo.cs*",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:46:27.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HospitalRoom.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\HospitalRoom.cs",
+              "RelativeDocumentMoniker": "HospitalManagementSystem\\HospitalRoom.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\HospitalRoom.cs",
+              "RelativeToolTip": "HospitalManagementSystem\\HospitalRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:46:06.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "HospitalManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\Program.cs",
+              "RelativeToolTip": "HospitalManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:46:04.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\Doctor.cs",
+              "RelativeDocumentMoniker": "HospitalManagementSystem\\Doctor.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\Doctor.cs",
+              "RelativeToolTip": "HospitalManagementSystem\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:43:02.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MedicalRecord.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\MedicalRecord.cs",
+              "RelativeDocumentMoniker": "HospitalManagementSystem\\MedicalRecord.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\MedicalRecord.cs",
+              "RelativeToolTip": "HospitalManagementSystem\\MedicalRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:42:51.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HospitalTests.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementTests\\HospitalTests.cs",
+              "RelativeDocumentMoniker": "HospitalManagementTests\\HospitalTests.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementTests\\HospitalTests.cs",
+              "RelativeToolTip": "HospitalManagementTests\\HospitalTests.cs",
+              "ViewState": "AgIAACQBAAAAAAAAAAAQwEQBAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:42:28.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\Patient.cs",
+              "RelativeDocumentMoniker": "HospitalManagementSystem\\Patient.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\HospitalManagementSystem\\HospitalManagementSystem\\Patient.cs",
+              "RelativeToolTip": "HospitalManagementSystem\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:40:04.769Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
