@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\smarthomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\smarthomecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\motionsensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\motionsensor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\iswitchable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\iswitchable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\coffeemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\coffeemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\ienergyconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\ienergyconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\airconditioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\airconditioner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\light.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\light.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A097890-7B93-87C2-4961-352B028AC669}|SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem.tests\\integrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A097890-7B93-87C2-4961-352B028AC669}|SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj|solutionrelative:smarthomesystem.tests\\integrationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A097890-7B93-87C2-4961-352B028AC669}|SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem.tests\\smarthomesystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3A097890-7B93-87C2-4961-352B028AC669}|SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj|solutionrelative:smarthomesystem.tests\\smarthomesystem.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A097890-7B93-87C2-4961-352B028AC669}|SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem.tests\\devicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A097890-7B93-87C2-4961-352B028AC669}|SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj|solutionrelative:smarthomesystem.tests\\devicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|c:\\users\\shere\\source\\repos\\45\\smarthomesystem\\smarthomesystem\\smarthomesystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6FAEF918-192C-4DE3-84D1-4F9EDA777D0B}|SmartHomeSystem\\SmartHomeSystem.csproj|solutionrelative:smarthomesystem\\smarthomesystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MotionSensor.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\MotionSensor.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\MotionSensor.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\MotionSensor.cs",
+              "RelativeToolTip": "SmartHomeSystem\\MotionSensor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:02:04.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\Program.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\Program.cs",
+              "RelativeToolTip": "SmartHomeSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T07:56:18.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CoffeeMachine.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\CoffeeMachine.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\CoffeeMachine.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\CoffeeMachine.cs",
+              "RelativeToolTip": "SmartHomeSystem\\CoffeeMachine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:48:03.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEnergyConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\IEnergyConsumer.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\IEnergyConsumer.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\IEnergyConsumer.cs",
+              "RelativeToolTip": "SmartHomeSystem\\IEnergyConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:04:53.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\Device.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\Device.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\Device.cs",
+              "RelativeToolTip": "SmartHomeSystem\\Device.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:11:31.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ISwitchable.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\ISwitchable.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\ISwitchable.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\ISwitchable.cs",
+              "RelativeToolTip": "SmartHomeSystem\\ISwitchable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:00:58.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SmartHomeController.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\SmartHomeController.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\SmartHomeController.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\SmartHomeController.cs",
+              "RelativeToolTip": "SmartHomeSystem\\SmartHomeController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwC4AAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T09:12:38.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AirConditioner.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\AirConditioner.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\AirConditioner.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\AirConditioner.cs",
+              "RelativeToolTip": "SmartHomeSystem\\AirConditioner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:44:27.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Light.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\Light.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\Light.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\Light.cs",
+              "RelativeToolTip": "SmartHomeSystem\\Light.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:27:11.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SmartHomeSystem.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj",
+              "RelativeDocumentMoniker": "SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj",
+              "RelativeToolTip": "SmartHomeSystem.Tests\\SmartHomeSystem.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T13:09:02.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IntegrationTests.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem.Tests\\IntegrationTests.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem.Tests\\IntegrationTests.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem.Tests\\IntegrationTests.cs",
+              "RelativeToolTip": "SmartHomeSystem.Tests\\IntegrationTests.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAgwFEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T13:11:49.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DeviceTests.cs",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem.Tests\\DeviceTests.cs",
+              "RelativeDocumentMoniker": "SmartHomeSystem.Tests\\DeviceTests.cs",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem.Tests\\DeviceTests.cs",
+              "RelativeToolTip": "SmartHomeSystem.Tests\\DeviceTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T13:11:46.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SmartHomeSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\SmartHomeSystem.csproj",
+              "RelativeDocumentMoniker": "SmartHomeSystem\\SmartHomeSystem.csproj",
+              "ToolTip": "C:\\Users\\shere\\source\\repos\\45\\SmartHomeSystem\\SmartHomeSystem\\SmartHomeSystem.csproj",
+              "RelativeToolTip": "SmartHomeSystem\\SmartHomeSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-29T08:00:19.048Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
